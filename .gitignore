@@ -1,0 +1,140 @@
+# ============================================================================
+# Kernel build output (Samsung Exynos 2200 / SM-S711B / s5e9925)
+# ============================================================================
+
+# Object files, archives, modules and compiler intermediate files
+*.o
+*.o.*
+*.a
+*.ko
+*.mod
+*.mod.c
+*.cmd
+*.d
+*.su
+*.ll
+*.lst
+*.i
+*.s
+*.symversions
+*.symvers
+*.order
+*.tmp
+*.pyc
+__pycache__/
+
+# Backup / patch leftovers
+*.orig
+*.rej
+*.patch
+*.diff
+
+# Hidden build state and generated config files
+.*
+!.gitignore
+!.gitattributes
+!.gitmodules
+!.mailmap
+!.clang-format
+!.cocciconfig
+!.get_maintainer.ignore
+!.rustfmt.toml
+
+# Top-level build artifacts
+/vmlinux
+/vmlinux.o
+/vmlinux.*
+/vmlinux-*
+/System.map
+/System.map-*
+/Module.symvers
+/modules.order
+/modules.builtin
+/modules.builtin.modinfo
+/tags
+/TAGS
+/linux
+/.config
+/.config.old
+
+# Linker scripts and generated assembly / data sources
+/arch/arm64/**/*.lds
+/arch/arm64/kernel/asm-offsets.s
+/kernel/bounds.s
+/scripts/mod/devicetable-offsets.s
+/arch/arm64/kernel/vdso/vdso.so*
+/arch/arm64/kernel/vdso32/vdso.so*
+/arch/arm64/crypto/poly1305-core.S
+/arch/arm64/crypto/sha256-core.S
+/arch/arm64/kvm/hyp/nvhe/hyp-reloc.S
+/arch/arm64/kvm/hyp/nvhe/gen-hyprel
+/arch/arm/vdso/vdsomunge
+
+# Generated headers / include trees
+/include/config/
+/include/generated/
+/include/ksym/
+/include/rust_generated/
+/usr/include/
+/arch/*/include/generated/
+/include/linux/olog.pb.h
+/include/linux/ologk.h
+
+# Generated C sources and ASN.1 files
+*.asn1.c
+*.asn1.h
+*.lex.c
+*.tab.c
+*.tab.h
+/drivers/crypto/fmp/fips*.c
+/drivers/scsi/scsi_devinfo_tbl.c
+/lib/oid_registry_data.c
+/net/wireless/shipped-certs.c
+
+# Device tree binaries
+*.dtb
+*.dtbo
+*.dtb.S
+
+# Generated tables / headers
+/fs/unicode/utf8data.h
+/lib/crc32table.h
+/security/selinux/av_permissions.h
+/security/selinux/flask.h
+/scripts/mod/devicetable-offsets.h
+/scripts/mod/elfconfig.h
+/kernel/config_data
+/kernel/config_data.gz
+/kernel/kheaders_data.tar.xz
+/kernel/kheaders.md5
+/certs/x509_certificate_list
+
+# Kernel image and initramfs
+/arch/arm64/boot/Image
+/arch/arm64/boot/Image.gz
+/arch/arm64/boot/Image.lz4
+/arch/arm64/boot/Image.bz2
+/arch/arm64/boot/Image.lzma
+/usr/initramfs_data.cpio
+/usr/initramfs_data.cpio.*
+/usr/initramfs_inc_data
+/usr/gen_init_cpio
+
+# Host tools built during the kernel build
+/scripts/asn1_compiler
+/scripts/basic/fixdep
+/scripts/dtc/dtc
+/scripts/extract-cert
+/scripts/genksyms/genksyms
+/scripts/kallsyms
+/scripts/kconfig/conf
+/scripts/mod/mk_elfconfig
+/scripts/mod/modpost
+/scripts/selinux/genheaders/genheaders
+/scripts/selinux/mdp/mdp
+/scripts/sorttable
+/scripts/unifdef
+/lib/gen_crc32table
+
+# ThinLTO cache
+/.thinlto-cache/
